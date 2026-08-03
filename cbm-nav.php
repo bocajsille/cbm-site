@@ -276,7 +276,6 @@
                 <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">Impact &amp; Accountability</p>
                     <a href="<?php echo home_url('/stories-of-impact'); ?>">Stories of Impact</a>
-                    <a href="<?php echo home_url('/the-missionary-call'); ?>">The Missionary Call</a>
                     <a href="<?php echo home_url('/annual-impact-report'); ?>">Annual Impact Report</a>
                     <a href="<?php echo home_url('/financials-financial-accountability'); ?>">Financials / Financial Accountability</a>
                 </div>
@@ -307,6 +306,7 @@
                 <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">Training &amp; Calling</p>
                     <a href="<?php echo home_url('/internship-program'); ?>">Internship Program &amp; Application</a>
+                    <a href="<?php echo home_url('/the-missionary-call'); ?>">The Missionary Call</a>
                     <a href="<?php echo home_url('/missionary-pathway'); ?>">Missionary Pathway</a>
                     <a href="<?php echo home_url('/ministry-opportunities'); ?>">Ministry Opportunities</a>
                     <a href="<?php echo home_url('/leadership-development'); ?>">Leadership Development</a>
