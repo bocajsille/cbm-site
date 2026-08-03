@@ -87,7 +87,7 @@
 <span class="lb">Property</span>
 <h2>Capital Campaign</h2>
 <p>CBM is currently working to retire the remaining investor notes associated with the 48-acre property acquired adjacent to and now merged with the ministry's Global Headquarters. The payoff of these obligations will unlock future site development for missionary training, leadership development, ministry expansion, and future Gospel initiatives.</p>
-<div class="fund-btns"><a href="https://www.continuetogive.com/cbm" target="_blank" rel="noopener" class="fund-btn">Give to the Capital Campaign</a></div>
+<div class="fund-btns"><a href="https://www.continuetogive.com/cbm" target="_blank" rel="noopener" class="fund-btn">Give to the Capital Campaign</a><a href="<?php echo home_url('/capital-campaign');?>" class="fund-btn-out">Learn About the Capital Campaign</a></div>
 </div>
 
 <div class="fund-section">

@@ -311,7 +311,7 @@
                     <a href="<?php echo home_url('/ministry-opportunities'); ?>">Ministry Opportunities</a>
                     <a href="<?php echo home_url('/leadership-development'); ?>">Leadership Development</a>
                     <a href="<?php echo home_url('/missionary-ministry-training'); ?>">Missionary &amp; Ministry Training</a>
-                    <a href="<?php echo home_url('/missionary-intern-training-center'); ?>">Missionary &amp; Intern Training Center</a>
+                    <a href="<?php echo home_url('/ministry -training-center'); ?>">Missionary &amp; Intern Training Center</a>
                     <a href="<?php echo home_url('/ministry-camp-staff-training'); ?>">Ministry &amp; Camp Staff Training</a>
                     <a href="<?php echo home_url('/ministry-training-center'); ?>">Ministry Training Center</a>
                 </div>
