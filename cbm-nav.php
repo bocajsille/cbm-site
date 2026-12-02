@@ -262,10 +262,11 @@
                     <a href="<?php echo home_url('/mission-vision'); ?>">Mission &amp; Vision</a>
                     <a href="<?php echo home_url('/beliefs-statement-of-faith'); ?>">Beliefs / Statement of Faith</a>
                     <a href="<?php echo home_url('/ministry-model-the-3-cs'); ?>">Ministry Model: The 3 C's</a>
-                    <a href="<?php echo home_url('/scope-global-impact'); ?>">Scope &amp; Global Impact</a>
+                    <a href="<?php echo home_url('/locations-of-ministry'); ?>">Locations of Ministry</a>
+                      <a href="<?php echo home_url('/child-protection-safety'); ?>">Child Protection &amp; Safety</a>
                 </div>
                 <div class="cbm-mega-col">
-                    <p class="cbm-mega-heading">Programs &amp; Outreach</p>
+                    <p class="cbm-mega-heading">What We Do</p>
                     <a href="<?php echo home_url('/christian-camps-camp-ministry'); ?>">Christian Camps &amp; Camp Ministry</a>
                     <a href="<?php echo home_url('/released-time-bible-education'); ?>">Released Time Bible Education</a>
                     <a href="<?php echo home_url('/mission-trips'); ?>">Mission Trips</a>
@@ -274,16 +275,16 @@
                     <a href="<?php echo home_url('/tuckaleechee-retreat-center'); ?>">Retreat Center</a>
                 </div>
                 <div class="cbm-mega-col">
-                    <p class="cbm-mega-heading">Impact &amp; Accountability</p>
+                    <p class="cbm-mega-heading">Impact &amp; Stewardship</p>
                     <a href="<?php echo home_url('/stories-of-impact'); ?>">Stories of Impact</a>
                     <a href="<?php echo home_url('/annual-impact-report'); ?>">Annual Impact Report</a>
                     <a href="<?php echo home_url('/financials-financial-accountability'); ?>">Financials / Financial Accountability</a>
                 </div>
                 <div class="cbm-mega-col">
-                    <p class="cbm-mega-heading">Leadership &amp; History</p>
+                    <p class="cbm-mega-heading">Leadership &amp; Heritage</p>
                     <a href="<?php echo home_url('/leadership-team'); ?>">Leadership Team</a>
-                    <a href="<?php echo home_url('/board-of-directors'); ?>">Board of Directors</a>
                     <a href="<?php echo home_url('/organizational-structure'); ?>">Organizational Structure</a>
+                    <a href="<?php echo home_url('/board-of-directors'); ?>">Board of Directors</a>
                     <a href="<?php echo home_url('/history-timeline'); ?>">History &amp; Timeline</a>
                     <a href="<?php echo home_url('/child-protection-safety'); ?>">Child Protection &amp; Safety</a>
                 </div>
@@ -300,29 +301,29 @@
                     <p class="cbm-mega-heading">Serve</p>
                     <a href="<?php echo home_url('/volunteer-opportunities'); ?>">Volunteer Opportunities</a>
                     <a href="<?php echo home_url('/serve-on-a-mission-trip'); ?>">Serve on a Mission Trip</a>
-                    <a href="<?php echo home_url('/work-at-a-cbm-camp'); ?>">Work at a CBM Camp</a>
                     <a href="<?php echo home_url('/summer-seasonal-staff'); ?>">Summer &amp; Seasonal Staff</a>
+                    <a href="<?php echo home_url('/work-at-a-cbm-camp'); ?>">Work at a CBM Camp</a>
                 </div>
                 <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">Training &amp; Calling</p>
-                    <a href="<?php echo home_url('/internship-program'); ?>">Internship Program &amp; Application</a>
-                    <a href="<?php echo home_url('/the-missionary-call'); ?>">The Missionary Call</a>
+                    <a href="<?php echo home_url('/internship-program'); ?>">Enrichment &amp; Immersion Internships</a>
+                    <a href="<?php echo home_url('/the-missionary-call'); ?>">The Missionary Calling</a>
                     <a href="<?php echo home_url('/missionary-pathway'); ?>">Missionary Pathway</a>
-                    <a href="<?php echo home_url('/ministry-opportunities'); ?>">Ministry Opportunities</a>
                     <a href="<?php echo home_url('/leadership-development'); ?>">Leadership Development</a>
                     <a href="<?php echo home_url('/missionary-ministry-training'); ?>">Missionary &amp; Ministry Training</a>
-                    <a href="<?php echo home_url('/ministry -training-center'); ?>">Missionary &amp; Intern Training Center</a>
+                    <a href="<?php echo home_url('/ministry-training-center'); ?>">Missionary &amp; Intern Training Center</a>
+                    <a href="<?php echo home_url('/ministry-opportunities'); ?>">Ministry Opportunities</a>
                     <a href="<?php echo home_url('/ministry-camp-staff-training'); ?>">Ministry &amp; Camp Staff Training</a>
                     <a href="<?php echo home_url('/ministry-training-center'); ?>">Ministry Training Center</a>
                 </div>
                 <div class="cbm-mega-col">
-                    <p class="cbm-mega-heading">Church Partnerships</p>
+                    <p class="cbm-mega-heading">Church Partnership</p>
                     <a href="<?php echo home_url('/invite-a-missionary'); ?>">Invite a Missionary to Your Church</a>
                     <a href="<?php echo home_url('/church-partnerships'); ?>">Church Partnerships</a>
                 </div>
                 <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">Prayer &amp; Engagement</p>
-                    <a href="<?php echo home_url('/become-a-prayer-partner'); ?>">Become a Prayer Partner</a>
+                    <a href="<?php echo home_url('/prayer-center'); ?>">Prayer Center</a>
                     <a href="<?php echo home_url('/host-attend-event'); ?>">Host or Attend an Event</a>
                     <a href="<?php echo home_url('/prayer-calendar'); ?>">Prayer Calendar</a>
                 </div>
@@ -336,13 +337,12 @@
             </button>
             <div class="cbm-dropdown-menu cbm-mega-menu">
                 <div class="cbm-mega-col">
-                    <p class="cbm-mega-heading">Family &amp; Children Resources</p>
+                    <p class="cbm-mega-heading">Family Resources</p>
                     <a href="<?php echo home_url('/bible-lessons-for-children'); ?>">Bible Lessons for Children</a>
                     <a href="<?php echo home_url('/cbm-kids'); ?>">CBM Kids</a>
                 </div>
                 <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">Church &amp; Leader Resources</p>
-                    <a href="<?php echo home_url('/ministry-training-resources'); ?>">Ministry Training Resources</a>
                     <a href="<?php echo home_url('/released-time-starter-kit'); ?>">Released Time Starter Kit</a>
                     <a href="<?php echo home_url('/camp-resources'); ?>">Camp Resources</a>
                     <a href="<?php echo home_url('/retreat-resources'); ?>">Retreat Resources</a>

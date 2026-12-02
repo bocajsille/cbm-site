@@ -4,7 +4,7 @@
 <head>
 <meta charset="<?php bloginfo('charset'); ?>">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Become a Prayer Partner | Children's Bible Ministries</title>
+<title>Prayer Center | Children's Bible Ministries</title>
 <meta name="description" content="Join the CBM Prayer Team and receive the monthly Prayer Calendar. Pray with us for missionaries, camps, Released Time, and Gospel ministry worldwide.">
 <?php wp_head(); ?>
 <style>

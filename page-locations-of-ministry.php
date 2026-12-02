@@ -1,14 +1,14 @@
 <?php
 /**
- * Template Name: Scope and Global Impact
- * Description: Scope & Global Impact page for Children's Bible Ministries
+ * Template Name: Locations of Ministry
+ * Description: Locations of Ministry page for Children's Bible Ministries
  */
 ?><!DOCTYPE html>
 <html <?php language_attributes(); ?>>
 <head>
     <meta charset="<?php bloginfo('charset'); ?>">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Scope &amp; Global Impact | Children's Bible Ministries</title>
+    <title>Locations of Ministry | Children's Bible Ministries</title>
     <meta name="description" content="Children's Bible Ministries serves children, families, and churches across the U.S. and internationally through a unified, Bible-centered ministry model.">
     <?php wp_head(); ?>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.min.css" crossorigin="">
@@ -330,9 +330,9 @@ body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background
             <p class="cbm-breadcrumb">
                 <a href="<?php echo home_url(); ?>">Home</a> &rsaquo;
                 About &rsaquo;
-                Scope &amp; Global Impact
+                Locations of Ministry
             </p>
-            <h1>Scope &amp; Global Impact</h1>
+            <h1>Locations of Ministry</h1>
         </div>
     </div>
 

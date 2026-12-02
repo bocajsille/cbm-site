@@ -185,7 +185,7 @@
 
 <div class="cta"><h2>The Mission Continues</h2><p>For nearly a century, God has used ordinary people who said "yes." The mission remains the same: teaching God's Word to children and youth and equipping others to do the same.</p>
 <div class="br">
-<a href="<?php echo home_url('/scope-gospel-impact');?>" class="btn">Scope &amp; Global Impact</a>
+<a href="<?php echo home_url('/locations-of-ministry');?>" class="btn">Locations of Ministry</a>
 <a href="<?php echo home_url('/missionary-pathway');?>" class="btng">Join the Mission</a>
 </div></div>
 <footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financials-financial-accountability');?>">Financial Accountability</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>

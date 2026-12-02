@@ -84,7 +84,7 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#fff;color:#1a2940;}
 <p>Domestic mission trips often support CBM camps, Released Time Bible Education programs, and urban and rural outreach ministries. Teams serve alongside CBM missionaries in Tennessee, Florida, North Carolina, Virginia, Pennsylvania, Michigan, Georgia, Alabama, Maryland, and other states.</p>
 <h3>International</h3>
 <p>International mission opportunities are connected to CBM's global affiliates and partner ministries in Honduras, Moldova, Kenya, and the United Kingdom. International teams serve in environments shaped by existing long-term missionaries and established ministry relationships.</p>
-<a href="<?php echo home_url('/scope-gospel-impact');?>" class="la">View CBM's Global Reach</a>
+<a href="<?php echo home_url('/locations-of-ministry');?>" class="la">View CBM's Global Reach</a>
 </div></div>
 
 <div class="s sw"><div class="si sin">
