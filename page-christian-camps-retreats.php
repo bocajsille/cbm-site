@@ -1,10 +1,10 @@
-<?php /* Template Name: Christian Camps and Camp Ministry */ ?>
+<?php /* Template Name: Christian Camps & Retreats */ ?>
 <!DOCTYPE html>
 <html <?php language_attributes(); ?>>
 <head>
 <meta charset="<?php bloginfo('charset'); ?>">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Christian Camps &amp; Camp Ministry | Children's Bible Ministries</title>
+<title>Christian Camps &amp; Retreats | Children's Bible Ministries</title>
 <meta name="description" content="CBM operates Christian camp ministries providing immersive, Scripture-centered environments for children, youth, families, and churches through summer camps, retreats, and group ministries.">
 <?php wp_head(); ?>
 <style>
@@ -69,8 +69,8 @@ body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background
 
 <div class="cbm-hero-band">
     <div class="cbm-hero-inner">
-        <p class="cbm-breadcrumb"><a href="<?php echo home_url(); ?>">Home</a> &rsaquo; Programs &amp; Outreach &rsaquo; Christian Camps &amp; Camp Ministry</p>
-        <h1>Christian Camps &amp; Camp Ministry</h1>
+        <p class="cbm-breadcrumb"><a href="<?php echo home_url(); ?>">Home</a> &rsaquo; Programs &amp; Outreach &rsaquo; Christian Camps &amp; Retreats</p>
+        <h1>Christian Camps &amp; Retreats</h1>
     </div>
 </div>
 

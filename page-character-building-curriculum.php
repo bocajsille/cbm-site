@@ -57,7 +57,7 @@
 <span class="lb">Overview</span>
 <h2>Scripture-Centered Teaching That Forms Character</h2>
 <p>CBM's Character-Building Curriculum is designed to provide children and youth with consistent, Scripture-based instruction that shapes both biblical understanding and daily living. Rooted in God's Word, this curriculum teaches foundational truths while emphasizing character formation that reflects Christ.</p>
-<p>Developed and written by CBM missionaries, the curriculum reflects both theological depth and real-world experience. It is actively used within CBM to teach Bible lessons in <a href="<?php echo home_url('/released-time-bible-education');?>">Bible Released Time programs</a> and Bible Clubs, ensuring that students receive clear, consistent instruction across multiple settings.</p>
+<p>Developed and written by CBM missionaries, the curriculum reflects both theological depth and real-world experience. It is actively used within CBM to teach Bible lessons in <a href="<?php echo home_url('/public-school-ministry');?>">Bible Released Time programs</a> and Bible Clubs, ensuring that students receive clear, consistent instruction across multiple settings.</p>
 <h3>Key Curriculum Distinctives</h3>
 <ul>
 <li><strong>Christ-Centered Teaching</strong> — Every lesson points students to Jesus Christ as the foundation for both salvation and daily living</li>
@@ -120,6 +120,6 @@
 </div></div>
 
 <div class="cta"><h2>Access the Curriculum</h2><p>CBM's Character-Building Curriculum is available to churches, ministries, and families who want to implement faithful, structured Bible teaching.</p>
-<div class="br"><a href="<?php echo home_url('/curriculum-request');?>" class="btn">Request Curriculum Access</a><a href="<?php echo home_url('/released-time-bible-education');?>" class="btng">Explore Released Time</a></div></div>
+<div class="br"><a href="<?php echo home_url('/curriculum-request');?>" class="btn">Request Curriculum Access</a><a href="<?php echo home_url('/public-school-ministry');?>" class="btng">Explore Released Time</a></div></div>
 <footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financials-financial-accountability');?>">Financial Accountability</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
 </div><?php wp_footer();?></body></html>

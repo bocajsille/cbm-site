@@ -202,7 +202,7 @@ body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
             <h1>Win a Child, Win a Life</h1>
             <p>Transforming lives through Christ across the globe</p>
             <div class="cbm-hero-buttons">
-                <a href="<?php echo home_url('/christian-camps-camp-ministry'); ?>" class="cbm-btn-primary">Find a Camp Near You</a>
+                <a href="<?php echo home_url('/christian-camps-retreats'); ?>" class="cbm-btn-primary">Find a Camp Near You</a>
                 <a href="<?php echo home_url('/volunteer-opportunities'); ?>" class="cbm-btn-secondary">Get Involved</a>
             </div>
         </div>
@@ -237,13 +237,13 @@ body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
                 <div class="cbm-program-icon">⛺</div>
                 <h3>Summer Camps &amp; Retreats</h3>
                 <p>Life-changing experiences where children encounter Christ through outdoor adventures, worship, and community.</p>
-                <a href="<?php echo home_url('/christian-camps-camp-ministry'); ?>" class="cbm-card-link">Explore Camps →</a>
+                <a href="<?php echo home_url('/christian-camps-retreats'); ?>" class="cbm-card-link">Explore Camps →</a>
             </div>
             <div class="cbm-program-card">
                 <div class="cbm-program-icon">📚</div>
                 <h3>Released Time Bible Education</h3>
                 <p>Weekly or monthly Bible instruction during school hours, reaching children where they are with God's Word.</p>
-                <a href="<?php echo home_url('/released-time-bible-education'); ?>" class="cbm-card-link">Learn More →</a>
+                <a href="<?php echo home_url('/public-school-ministry'); ?>" class="cbm-card-link">Learn More →</a>
             </div>
             <div class="cbm-program-card">
                 <div class="cbm-program-icon">✉️</div>
@@ -259,7 +259,7 @@ body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
         <h2 class="cbm-section-title">Get Involved</h2>
         <p class="cbm-section-subtitle">Join us in making an eternal impact</p>
         <div class="cbm-involvement-grid">
-            <a href="<?php echo home_url('/christian-camps-camp-ministry'); ?>" class="cbm-involvement-card">
+            <a href="<?php echo home_url('/christian-camps-retreats'); ?>" class="cbm-involvement-card">
                 <h3>Parents</h3>
                 <p>Register your children for transformative camp experiences that build lasting faith.</p>
             </a>

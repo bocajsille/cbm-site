@@ -78,7 +78,7 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#fff;color:#1a2940;}
 <h3>"I Came as a Camper…"</h3>
 <div class="story-quote"><p>"I first attended a CBM camp as a child. Years later, I returned as summer staff — and eventually sensed the Lord leading me into ministry."</p><cite>— CBM Missionary</cite></div>
 <p>Stories like this reflect what God does when children are faithfully exposed to Scripture in environments designed for His glory. Add your full story content here.</p>
-<a href="<?php echo home_url('/christian-camps-camp-ministry');?>" class="la">Explore Camp Ministry</a>
+<a href="<?php echo home_url('/christian-camps-retreats');?>" class="la">Explore Camp Ministry</a>
 </div>
 </div>
 </div></div>
@@ -93,7 +93,7 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#fff;color:#1a2940;}
 <div>
 <h3>A Child Encounters the Gospel</h3>
 <p>Released Time Bible Education creates opportunities to share God's Word with children who might not otherwise hear it. Add your full story content here.</p>
-<a href="<?php echo home_url('/released-time-bible-education');?>" class="la">Learn About Released Time</a>
+<a href="<?php echo home_url('/public-school-ministry');?>" class="la">Learn About Released Time</a>
 </div>
 </div>
 </div></div>

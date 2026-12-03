@@ -65,7 +65,7 @@
 <div class="cat-card"><h3>Homeschool Events</h3><p>Field trips, enrichment programs, retreats, and homeschool-specific gatherings at CBM locations.</p><a href="<?php echo home_url('/homeschool-events');?>">View Homeschool Events</a></div>
 <div class="cat-card"><h3>Mission Trips</h3><p>Serve alongside missionaries through short-term ministry opportunities in the U.S. and internationally.</p><a href="<?php echo home_url('/serve-on-a-mission-trip');?>">Serve on a Mission Trip</a></div>
 <div class="cat-card"><h3>Volunteer Opportunities</h3><p>Work projects, ministry teams, and seasonal service opportunities including Volunteer Work Weeks at headquarters.</p><a href="<?php echo home_url('/volunteer-opportunities');?>">View Volunteer Opportunities</a></div>
-<div class="cat-card"><h3>Camp Events</h3><p>Summer camps, retreats, group ministries, and special events at CBM camp locations across the eastern U.S.</p><a href="<?php echo home_url('/christian-camps-camp-ministry');?>">Explore Camp Ministry</a></div>
+<div class="cat-card"><h3>Camp Events</h3><p>Summer camps, retreats, group ministries, and special events at CBM camp locations across the eastern U.S.</p><a href="<?php echo home_url('/christian-camps-retreats');?>">Explore Camp Ministry</a></div>
 <div class="cat-card"><h3>Special Events</h3><p>Open houses, banquets, sweetheart events, fundraising events, and community celebrations across the CBM family.</p><a href="<?php echo home_url('/stories-of-impact');?>">Stories of Impact</a></div>
 </div>
 </div></div>

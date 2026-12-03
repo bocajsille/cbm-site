@@ -263,12 +263,12 @@
                     <a href="<?php echo home_url('/beliefs-statement-of-faith'); ?>">Beliefs / Statement of Faith</a>
                     <a href="<?php echo home_url('/ministry-model-the-3-cs'); ?>">Ministry Model: The 3 C's</a>
                     <a href="<?php echo home_url('/locations-of-ministry'); ?>">Locations of Ministry</a>
-                      <a href="<?php echo home_url('/child-protection-safety'); ?>">Child Protection &amp; Safety</a>
+                    <a href="<?php echo home_url('/child-protection-safety'); ?>">Child Protection &amp; Safety</a>
                 </div>
                 <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">What We Do</p>
-                    <a href="<?php echo home_url('/christian-camps-camp-ministry'); ?>">Christian Camps &amp; Camp Ministry</a>
-                    <a href="<?php echo home_url('/released-time-bible-education'); ?>">Released Time Bible Education</a>
+                    <a href="<?php echo home_url('/christian-camps-retreats'); ?>">Christian Camps &amp; Retreats</a>
+                    <a href="<?php echo home_url('/public-school-ministry'); ?>">Public School Ministry</a>
                     <a href="<?php echo home_url('/mission-trips'); ?>">Mission Trips</a>
                     <a href="<?php echo home_url('/character-building-curriculum'); ?>">Character-Building Curriculum</a>
                     <a href="<?php echo home_url('/homeschool-events'); ?>">Homeschool Events</a>

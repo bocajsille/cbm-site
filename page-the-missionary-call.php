@@ -79,7 +79,7 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#fff;color:#1a2940;}
 <span class="lbl">Ordinary Obedience</span>
 <h2>Missionaries Are Ordinary People Who Said "Yes"</h2>
 <p>Missionaries are not spiritual celebrities or people who have somehow "arrived" at a higher level of Christianity. They are ordinary believers who, over time, sensed God leading them toward vocational ministry and chose to respond in obedience.</p>
-<p>Some first served as <a href="<?php echo home_url('/volunteer-opportunities');?>">volunteers</a>. Others came through <a href="<?php echo home_url('/christian-camps-camp-ministry');?>">camps</a>, <a href="<?php echo home_url('/internship-program');?>">internships</a>, <a href="<?php echo home_url('/serve-on-a-mission-trip');?>">mission trips</a>, church ministry, or ordinary acts of service. Most did not begin with a perfectly clear plan for their lives.</p>
+<p>Some first served as <a href="<?php echo home_url('/volunteer-opportunities');?>">volunteers</a>. Others came through <a href="<?php echo home_url('/christian-camps-retreats');?>">camps</a>, <a href="<?php echo home_url('/internship-program');?>">internships</a>, <a href="<?php echo home_url('/serve-on-a-mission-trip');?>">mission trips</a>, church ministry, or ordinary acts of service. Most did not begin with a perfectly clear plan for their lives.</p>
 <p>What set them apart was not perfection or extraordinary ability — it was a willingness to say "yes" to the Lord's leading, one step at a time.</p>
 </div></div>
 

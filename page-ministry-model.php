@@ -377,7 +377,7 @@ body { font-family: 'Georgia', serif; color: #1a1a1a; }
         </ul>
         <p>While the format and audience of these classes vary by location and cultural context, each class remains <strong>Bible-centric, Christ-focused, and ministry-driven</strong>. This flexibility allows CBM to meet real needs while maintaining theological consistency and mission clarity across every ministry site.</p>
         <div class="cbm-c-buttons">
-          <a href="/released-time-bible-education" class="cbm-btn-outline">Learn about Bible Released Time Education</a>
+          <a href="/public-school-ministry" class="cbm-btn-outline">Learn about Bible Released Time Education</a>
           <a href="/homeschool-events" class="cbm-btn-outline">Explore Homeschool Programs</a>
           <a href="/internship" class="cbm-btn-outline">Learn about the CBM Internship</a>
           <a href="/church-partnerships-overview" class="cbm-btn-outline">Explore Church Partnerships</a>
