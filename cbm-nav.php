@@ -272,16 +272,15 @@
                     <a href="<?php echo home_url('/mission-trips'); ?>">Mission Trips</a>
                     <a href="<?php echo home_url('/internship-program'); ?>">Enrichment &amp; Immersion Programs</a>
                     <a href="<?php echo home_url('/leadership-development'); ?>">Leadership Training</a>
-                    <!-- <a href="<?php echo home_url('/character-building-curriculum'); ?>">Character-Building Curriculum</a> -->
                     <a href="<?php echo home_url('/homeschool-events'); ?>">Serving Homeschoolers</a>
-                    <a href="<?php echo home_url('/tuckaleechee-retreat-center'); ?>">Our Conference & Retreat Centers</a>
+                    <a href="<?php echo home_url('/tuckaleechee-retreat-center'); ?>">Our Conference &amp; Retreat Centers</a>
                     <a href="<?php echo home_url('/gospel-ministry-planting'); ?>">Gospel Ministry Planting</a>
                 </div>
                 <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">Impact &amp; Stewardship</p>
                     <a href="<?php echo home_url('/stories-of-impact'); ?>">Stories of Impact</a>
-                    <a href="<?php echo home_url('/annual-impact-report'); ?>">Annual Impact Report</a>
-                    <a href="<?php echo home_url('/financials-financial-accountability'); ?>">Financials / Financial Accountability</a>
+                    <a href="<?php echo home_url('/annual-praise-report'); ?>">Annual Praise Report</a>
+                    <a href="<?php echo home_url('/financial-stewardship'); ?>">Financial Stewardship</a>
                 </div>
                 <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">Leadership &amp; Heritage</p>
@@ -347,6 +346,7 @@
                 <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">Church &amp; Leader Resources</p>
                     <a href="<?php echo home_url('/released-time-starter-kit'); ?>">Released Time Starter Kit</a>
+                    <a href="<?php echo home_url('/character-building-curriculum'); ?>">Character-Building Curriculum</a>
                     <a href="<?php echo home_url('/camp-resources'); ?>">Camp Resources</a>
                     <a href="<?php echo home_url('/retreat-resources'); ?>">Retreat Resources</a>
                 </div>

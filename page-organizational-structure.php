@@ -106,7 +106,7 @@
 <div class="cta"><h2>Learn More About CBM</h2><p>Explore leadership, financial accountability, and ministry impact.</p>
 <div class="br">
 <a href="<?php echo home_url('/leadership-team');?>" class="btn">Leadership Team</a>
-<a href="<?php echo home_url('/annual-impact-report');?>" class="btng">Annual Impact Report</a>
+<a href="<?php echo home_url('/annual-praise-report');?>" class="btng">Annual Praise Report</a>
 </div></div>
-<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financials-financial-accountability');?>">Financial Accountability</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
+<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financial-stewardship');?>">Financial Stewardship</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
 </div><?php wp_footer();?></body></html>

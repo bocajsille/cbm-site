@@ -112,5 +112,5 @@
 <a href="<?php echo home_url('/ways-to-give');?>" class="btn">All Ways to Give</a>
 <a href="<?php echo home_url('/donor-care');?>" class="btng">Questions? Contact Donor Care</a>
 </div></div>
-<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financials-financial-accountability');?>">Financial Accountability</a> &bull; Federal Tax ID: 59-066-2267</p></div></footer>
+<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financial-stewardship');?>">Financial Stewardship</a> &bull; Federal Tax ID: 59-066-2267</p></div></footer>
 </div><?php wp_footer();?></body></html>

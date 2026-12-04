@@ -1,10 +1,10 @@
-<?php /* Template Name: Financials Financial Accountability */ ?>
+<?php /* Template Name: Financial Stewardship */ ?>
 <!DOCTYPE html>
 <html <?php language_attributes(); ?>>
 <head>
 <meta charset="<?php bloginfo('charset'); ?>">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Financial Accountability | Children's Bible Ministries</title>
+<title>Financial Stewardship | Children's Bible Ministries</title>
 <meta name="description" content="CBM is committed to financial transparency, responsible stewardship, and accountability to donors, churches, and ministry partners.">
 <?php wp_head(); ?>
 <style>
@@ -40,8 +40,8 @@
 <body <?php body_class(); ?>><?php wp_body_open(); ?><?php get_template_part('cbm-nav'); ?>
 <div id="w">
 <div class="h"><div class="hi">
-<p class="bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; <a href="<?php echo home_url('/impact-and-accountability');?>">Impact &amp; Accountability</a> &rsaquo; Financial Accountability</p>
-<h1>Financial Accountability</h1>
+<p class="bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; <a href="<?php echo home_url('/impact-and-stewardship');?>">Impact &amp; Stewardship</a> &rsaquo; Financial Stewardship</p>
+<h1>Financial Stewardship</h1>
 </div></div>
 <div class="ib"><p>Children's Bible Ministries is committed to financial transparency, responsible stewardship, and accountability to the donors, churches, and ministry partners who make Gospel ministry possible. Every gift entrusted to CBM is stewarded with integrity and Gospel-centered purpose.</p></div>
 
@@ -58,8 +58,8 @@
 <span class="lb">Financial Documents</span>
 <h2>Financial Information &amp; Reports</h2>
 <p>Annual reports, ministry updates, and financial information are made available to help churches, donors, and ministry partners better understand the work and impact of the ministry. Additional financial information may be available upon request.</p>
-<div class="placeholder-note"><p>⚠️ <strong>Webmaster note:</strong> Add downloadable financial documents here — 990 forms, audited financial statements, or ministry financial summaries. Upload PDFs to the media library and link them. Consider using a clean card grid matching the Annual Impact Report format.</p></div>
-<a href="<?php echo home_url('/annual-impact-report');?>" class="la">View Annual Impact Reports</a>
+<div class="placeholder-note"><p>⚠️ <strong>Webmaster note:</strong> Add downloadable financial documents here — 990 forms, audited financial statements, or ministry financial summaries. Upload PDFs to the media library and link them. Consider using a clean card grid matching the Annual Praise Report format.</p></div>
+<a href="<?php echo home_url('/annual-praise-report');?>" class="la">View Annual Impact Reports</a>
 </div></div>
 
 <div class="s sw"><div class="si sin">
@@ -72,7 +72,7 @@
 <div class="cta"><h2>Partner With CBM</h2><p>Your giving supports missionaries, ministry locations, training programs, and the proclamation of God's Word to children and youth around the world.</p>
 <div class="br">
 <a href="https://www.continuetogive.com/cbm" target="_blank" rel="noopener" class="btn">Give to CBM</a>
-<a href="<?php echo home_url('/annual-impact-report');?>" class="btng">View Impact Reports</a>
+<a href="<?php echo home_url('/annual-praise-report');?>" class="btng">View Impact Reports</a>
 </div></div>
-<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financials-financial-accountability');?>">Financial Accountability</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
+<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financial-stewardship');?>">Financial Stewardship</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
 </div><?php wp_footer();?></body></html>

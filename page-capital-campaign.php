@@ -110,7 +110,7 @@
 <li>Treasurer oversight and external CPA involvement</li>
 </ul>
 <p>CBM currently carries no bank debt associated with this property. The remaining obligation consists solely of short-term investment notes from 4 ministry partners who helped make the acquisition possible.</p>
-<a href="<?php echo home_url('/financials-financial-accountability');?>" class="la">View Financial Accountability</a>
+<a href="<?php echo home_url('/financial-stewardship');?>" class="la">View Financial Stewardship</a>
 </div></div>
 
 <div class="s sw"><div class="si sin">
@@ -155,6 +155,6 @@
 </div>
 </div>
 
-<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financials-financial-accountability');?>">Financial Accountability</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
+<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financial-stewardship');?>">Financial Stewardship</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
 
 </div><?php wp_footer();?></body></html>

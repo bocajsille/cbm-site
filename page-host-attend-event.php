@@ -75,5 +75,5 @@
 <a href="<?php echo home_url('/become-a-prayer-partner');?>" class="btn">Become a Prayer Partner</a>
 <a href="<?php echo home_url('/volunteer-opportunities');?>" class="btng">Volunteer with CBM</a>
 </div></div>
-<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financials-financial-accountability');?>">Financial Accountability</a></p></div></footer>
+<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financial-stewardship');?>">Financial Stewardship</a></p></div></footer>
 </div><?php wp_footer();?></body></html>

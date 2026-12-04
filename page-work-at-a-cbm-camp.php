@@ -82,5 +82,5 @@
 
 <div class="cta"><h2>Explore Long-Term Camp Ministry</h2><p>If God is calling you toward full-time camp ministry, we would love to connect with you and walk alongside you in discerning the next step.</p>
 <div class="br"><a href="<?php echo home_url('/missionary-pathway');?>" class="btn">Missionary Pathway</a><a href="<?php echo home_url('/summer-seasonal-staff');?>" class="btng">Summer &amp; Seasonal Staff</a></div></div>
-<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financials-financial-accountability');?>">Financial Accountability</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
+<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financial-stewardship');?>">Financial Stewardship</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
 </div><?php wp_footer();?></body></html>

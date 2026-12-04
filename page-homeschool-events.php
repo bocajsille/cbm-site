@@ -90,5 +90,5 @@
 
 <div class="cta"><h2>Partner With CBM for Your Family</h2><p>CBM is here to come alongside your family with Bible-centered events, resources, and community.</p>
 <div class="br"><a href="<?php echo home_url('/bible-lessons-for-children');?>" class="btn">Bible Lessons for Children</a><a href="<?php echo home_url('/christian-camps-retreats');?>" class="btng">Explore Camp Ministry</a></div></div>
-<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financials-financial-accountability');?>">Financial Accountability</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
+<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financial-stewardship');?>">Financial Stewardship</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
 </div><?php wp_footer();?></body></html>

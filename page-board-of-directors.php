@@ -47,7 +47,7 @@
 <body <?php body_class(); ?>><?php wp_body_open(); ?><?php get_template_part('cbm-nav'); ?>
 <div id="w">
 <div class="h"><div class="hi">
-<p class="bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; <a href="<?php echo home_url('/leadership-and-history');?>">Leadership &amp; History</a> &rsaquo; Board of Directors</p>
+<p class="bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; Leadership &amp; History &rsaquo; Board of Directors</p>
 <h1>Board of Directors</h1>
 </div></div>
 <div class="ib"><p>Children's Bible Ministries is governed by a Board of Directors committed to ensuring that the ministry remains faithful to its mission, biblical convictions, and long-term calling — providing accountability, counsel, and oversight to help strengthen Gospel ministry for generations to come.</p></div>
@@ -71,7 +71,7 @@
 <li>Providing strategic direction and organizational guidance</li>
 <li>Supporting and evaluating executive leadership</li>
 <li>Approving major policies and ministry initiatives</li>
-<li>Ensuring responsible <a href="<?php echo home_url('/financials-financial-accountability');?>">financial stewardship</a></li>
+<li>Ensuring responsible <a href="<?php echo home_url('/financial-stewardship');?>">financial stewardship</a></li>
 <li>Safeguarding the long-term health of the ministry</li>
 <li>Strengthening accountability throughout the organization</li>
 </ul>
@@ -125,8 +125,8 @@
 <span class="lb">Stewardship</span>
 <h2>Accountability &amp; Stewardship</h2>
 <p>Children's Bible Ministries recognizes that every donation, prayer, volunteer effort, and ministry partnership represents a sacred trust. The Board works alongside the Global Directors to help ensure that resources entrusted to the ministry are managed responsibly and used effectively to advance the Gospel — through financial accountability, organizational transparency, policy oversight, mission alignment, and long-term stewardship.</p>
-<a href="<?php echo home_url('/financials-financial-accountability');?>" class="la">View Financial Accountability</a>
-<br><a href="<?php echo home_url('/annual-impact-report');?>" class="la" style="margin-top:.6rem;">View Annual Impact Reports</a>
+<a href="<?php echo home_url('/financial-stewardship');?>" class="la">View Financial Stewardship</a>
+<br><a href="<?php echo home_url('/annual-praise-report');?>" class="la" style="margin-top:.6rem;">View Annual Impact Reports</a>
 </div></div>
 
 <div class="cta"><h2>Learn More About CBM</h2><p>Explore leadership, organizational structure, and ministry impact.</p>
@@ -134,5 +134,5 @@
 <a href="<?php echo home_url('/leadership-team');?>" class="btn">Leadership Team</a>
 <a href="<?php echo home_url('/organizational-structure');?>" class="btng">Organizational Structure</a>
 </div></div>
-<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financials-financial-accountability');?>">Financial Accountability</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
+<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financial-stewardship');?>">Financial Stewardship</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
 </div><?php wp_footer();?></body></html>

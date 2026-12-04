@@ -98,5 +98,5 @@
 
 <div class="cta"><h2>Safe Ministry Is Our Priority</h2><p>Parents, churches, and ministry partners can trust that CBM takes the safety and wellbeing of every child seriously.</p>
 <div class="br"><a href="<?php echo home_url('/volunteer-opportunities');?>" class="btn">Volunteer with CBM</a></div></div>
-<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financials-financial-accountability');?>">Financial Accountability</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
+<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financial-stewardship');?>">Financial Stewardship</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
 </div><?php wp_footer();?></body></html>

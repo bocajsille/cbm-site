@@ -61,7 +61,7 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#fff;color:#1a2940;}
 
 <div class="cbm-hero">
 <div class="cbm-hero-inner">
-<p class="cbm-bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; <a href="<?php echo home_url('/impact-and-accountability');?>">Impact &amp; Accountability</a> &rsaquo; Stories of Impact</p>
+<p class="cbm-bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; <a href="<?php echo home_url('/impact-and-stewardship');?>">Impact &amp; Stewardship</a> &rsaquo; Stories of Impact</p>
 <h1>Stories of Impact</h1>
 </div></div>
 
@@ -120,7 +120,7 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#fff;color:#1a2940;}
 <a href="<?php echo home_url('/serve-on-a-mission-trip');?>" class="btng">Serve with CBM</a>
 </div>
 </div>
-<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financials-financial-accountability');?>">Financial Accountability</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
+<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financial-stewardship');?>">Financial Stewardship</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
 </div>
 <?php wp_footer();?>
 </body></html>

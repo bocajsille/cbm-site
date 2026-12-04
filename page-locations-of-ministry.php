@@ -581,7 +581,7 @@ body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background
         <div class="cbm-footer-inner">
             <div class="cbm-footer-bottom">
                 <p>&copy; <?php echo date('Y'); ?> Children's Bible Ministries, Inc. &bull;
-                <a href="<?php echo home_url('/financials-financial-accountability'); ?>">Financial Accountability</a> &bull;
+                <a href="<?php echo home_url('/financial-stewardship'); ?>">Financial Stewardship</a> &bull;
                 <a href="<?php echo home_url('/child-protection-safety'); ?>">Child Protection Policy</a></p>
             </div>
         </div>

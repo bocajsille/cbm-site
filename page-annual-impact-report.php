@@ -1,10 +1,10 @@
-<?php /* Template Name: Annual Impact Report */ ?>
+<?php /* Template Name: Annual Praise Report */ ?>
 <!DOCTYPE html>
 <html <?php language_attributes(); ?>>
 <head>
 <meta charset="<?php bloginfo('charset'); ?>">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Annual Impact Report | Children's Bible Ministries</title>
+<title>Annual Praise Report | Children's Bible Ministries</title>
 <meta name="description" content="Explore annual ministry impact reports from CBM highlighting gospel outreach, stewardship, missionary training, and lives impacted through God's Word.">
 <?php wp_head(); ?>
 <style>
@@ -60,8 +60,8 @@
 <body <?php body_class(); ?>><?php wp_body_open(); ?><?php get_template_part('cbm-nav'); ?>
 <div id="w">
 <div class="h"><div class="hi">
-<p class="bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; <a href="<?php echo home_url('/impact-and-accountability');?>">Impact &amp; Accountability</a> &rsaquo; Annual Impact Report</p>
-<h1>Annual Impact Report</h1>
+<p class="bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; <a href="<?php echo home_url('/impact-and-stewardship');?>">Impact &amp; Stewardship</a> &rsaquo; Annual Praise Report</p>
+<h1>Annual Praise Report</h1>
 </div></div>
 <div class="ib"><p>Each and every year since 1935, Children's Bible Ministries has had the privilege of witnessing God work through Bible camps, Bible teaching, correspondence lessons, community outreach, leadership development, church partnerships, and discipleship ministry around the world. These reports represent lives impacted through the consistent teaching of God's Word.</p></div>
 
@@ -99,7 +99,7 @@
 <div class="stat"><div class="stat-num">2014</div><div class="stat-lbl">Internship Program Launch</div></div>
 <div class="stat"><div class="stat-num">2022</div><div class="stat-lbl">Training Center Opening</div></div>
 </div>
-<a href="<?php echo home_url('/financials-financial-accountability');?>" class="la">View Financial Accountability</a>
+<a href="<?php echo home_url('/financial-stewardship');?>" class="la">View Financial Stewardship</a>
 </div></div>
 
 <div class="s sw"><div class="si">
@@ -107,9 +107,9 @@
 <h2>Annual Impact Reports</h2>
 <div class="placeholder-note"><p>⚠️ <strong>Webmaster note:</strong> Upload PDF report files to the media library and replace the # href links below with the actual PDF URLs. Add cover image thumbnails for each report card.</p></div>
 <div class="report-grid">
-<div class="report-card"><div class="report-cover">[ 2025 Report Cover ]</div><div class="report-body"><h4>2025 Annual Impact Report</h4><p>Highlights from a year of Gospel ministry through camps, Bible teaching, missionary outreach, discipleship, and church partnership.</p><a href="#">Download PDF</a></div></div>
-<div class="report-card"><div class="report-cover">[ 2024 Report Cover ]</div><div class="report-body"><h4>2024 Annual Impact Report</h4><p>Ministry stories, outreach highlights, and stewardship updates from CBM ministry efforts throughout the year.</p><a href="#">Download PDF</a></div></div>
-<div class="report-card"><div class="report-cover">[ 2023 Report Cover ]</div><div class="report-body"><h4>2023 Annual Impact Report</h4><p>A look at ministry growth, Gospel outreach, and continued ministry development across CBM locations.</p><a href="#">Download PDF</a></div></div>
+<div class="report-card"><div class="report-cover">[ 2025 Report Cover ]</div><div class="report-body"><h4>2025 Annual Praise Report</h4><p>Highlights from a year of Gospel ministry through camps, Bible teaching, missionary outreach, discipleship, and church partnership.</p><a href="#">Download PDF</a></div></div>
+<div class="report-card"><div class="report-cover">[ 2024 Report Cover ]</div><div class="report-body"><h4>2024 Annual Praise Report</h4><p>Ministry stories, outreach highlights, and stewardship updates from CBM ministry efforts throughout the year.</p><a href="#">Download PDF</a></div></div>
+<div class="report-card"><div class="report-cover">[ 2023 Report Cover ]</div><div class="report-body"><h4>2023 Annual Praise Report</h4><p>A look at ministry growth, Gospel outreach, and continued ministry development across CBM locations.</p><a href="#">Download PDF</a></div></div>
 </div>
 </div></div>
 
@@ -132,5 +132,5 @@
 <a href="<?php echo home_url('/ways-to-give');?>" class="btn">Support the Ministry</a>
 <a href="<?php echo home_url('/stories-of-impact');?>" class="btng">Read Stories of Impact</a>
 </div></div>
-<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financials-financial-accountability');?>">Financial Accountability</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
+<footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financial-stewardship');?>">Financial Stewardship</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
 </div><?php wp_footer();?></body></html>
