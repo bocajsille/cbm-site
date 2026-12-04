@@ -1,10 +1,10 @@
-<?php /* Template Name: Work at a CBM Camp */ ?>
+<?php /* Template Name: Full-Time Christian Camp MInistry */ ?>
 <!DOCTYPE html>
 <html <?php language_attributes(); ?>>
 <head>
 <meta charset="<?php bloginfo('charset'); ?>">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Work at a CBM Camp | Children's Bible Ministries</title>
+<title>Full-Time Christian Camp MInistry | Children's Bible Ministries</title>
 <meta name="description" content="Explore year-round camp ministry with CBM through missionary service focused on discipleship, hospitality, Bible teaching, and gospel outreach.">
 <?php wp_head(); ?>
 <style>
@@ -40,8 +40,8 @@
 <body <?php body_class(); ?>><?php wp_body_open(); ?><?php get_template_part('cbm-nav'); ?>
 <div id="w">
 <div class="h"><div class="hi">
-<p class="bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; Serve &rsaquo; Work at a CBM Camp</p>
-<h1>Work at a CBM Camp</h1>
+<p class="bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; Serve &rsaquo; Full-Time Christian Camp MInistry</p>
+<h1>Full-Time Christian Camp MInistry</h1>
 </div></div>
 <div class="ib"><p>Camp ministry at Children's Bible Ministries is much more than seasonal programming — it is year-round gospel ministry. For those called to vocational ministry, serving at a CBM camp is an opportunity to invest in the next generation and help create environments where the Gospel is consistently taught and lived out throughout the entire year.</p></div>
 
@@ -69,7 +69,7 @@
 
 <div class="s sw"><div class="si sin">
 <span class="lb">The Pathway In</span><h2>How People Get Here</h2>
-<p>Most long-term camp ministry workers at CBM began through shorter-term experiences — <a href="<?php echo home_url('/summer-seasonal-staff');?>">summer staff</a>, <a href="<?php echo home_url('/volunteer-opportunities');?>">volunteering</a>, <a href="<?php echo home_url('/internship-program');?>">internships</a>, or mission trips. Over time, the Lord used those experiences to grow a deeper burden for camp ministry and a sense of long-term calling.</p>
+<p>Most long-term camp ministry workers at CBM began through shorter-term experiences — <a href="<?php echo home_url('/work-at-summer-camp');?>">summer staff</a>, <a href="<?php echo home_url('/volunteer-opportunities');?>">volunteering</a>, <a href="<?php echo home_url('/internship-program');?>">internships</a>, or mission trips. Over time, the Lord used those experiences to grow a deeper burden for camp ministry and a sense of long-term calling.</p>
 <p>CBM's <a href="<?php echo home_url('/missionary-pathway');?>">Missionary Pathway</a> provides a structured, church-supported process for moving from exploration toward long-term ministry placement at a CBM camp location.</p>
 <a href="<?php echo home_url('/missionary-pathway');?>" class="la">Explore the Missionary Pathway</a>
 </div></div>
@@ -81,6 +81,6 @@
 </div></div>
 
 <div class="cta"><h2>Explore Long-Term Camp Ministry</h2><p>If God is calling you toward full-time camp ministry, we would love to connect with you and walk alongside you in discerning the next step.</p>
-<div class="br"><a href="<?php echo home_url('/missionary-pathway');?>" class="btn">Missionary Pathway</a><a href="<?php echo home_url('/summer-seasonal-staff');?>" class="btng">Summer &amp; Seasonal Staff</a></div></div>
+<div class="br"><a href="<?php echo home_url('/missionary-pathway');?>" class="btn">Missionary Pathway</a><a href="<?php echo home_url('/work-at-summer-camp');?>" class="btng">Summer &amp; Seasonal Staff</a></div></div>
 <footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financial-stewardship');?>">Financial Stewardship</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
 </div><?php wp_footer();?></body></html>

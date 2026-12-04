@@ -25,7 +25,7 @@
 <body <?php body_class(); ?>><?php wp_body_open(); ?><?php get_template_part('cbm-nav'); ?>
 <div id="w">
 <div class="h"><div class="hi">
-<p class="bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; Prayer &amp; Engagement &rsaquo; Prayer Calendar</p>
+<p class="bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; Prayer &amp; Events &rsaquo; Prayer Calendar</p>
 <h1>Prayer Calendar</h1>
 </div></div>
 <div class="body-section">

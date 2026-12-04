@@ -108,7 +108,7 @@
 <h2>Summer Staff &amp; Volunteer Training</h2>
 <p>CBM locations provide training for seasonal staff members and volunteers serving throughout the year, which may include child protection and safety procedures, emergency preparedness, ministry philosophy, teaching and discipleship methods, camp operations, and program-specific instruction.</p>
 <p>Because ministry opportunities vary across the CBM family, seasonal training is typically conducted by individual ministry locations according to local needs and requirements.</p>
-<a href="<?php echo home_url('/summer-seasonal-staff');?>" class="la">Explore Summer &amp; Seasonal Staff Opportunities</a>
+<a href="<?php echo home_url('/work-at-summer-camp');?>" class="la">Explore Summer &amp; Seasonal Staff Opportunities</a>
 <a href="<?php echo home_url('/volunteer-opportunities');?>" class="la">Explore Volunteer Opportunities</a>
 </div></div>
 

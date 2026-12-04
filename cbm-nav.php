@@ -284,11 +284,10 @@
                 </div>
                 <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">Leadership &amp; Heritage</p>
-                    <a href="<?php echo home_url('/leadership-team'); ?>">Leadership Team</a>
+                    <a href="<?php echo home_url('/board-of-directors'); ?>">Global Board of Directors</a>
+                    <a href="<?php echo home_url('/leadership-team'); ?>">Global Leadership Team</a>
                     <a href="<?php echo home_url('/organizational-structure'); ?>">Organizational Structure</a>
-                    <a href="<?php echo home_url('/board-of-directors'); ?>">Board of Directors</a>
                     <a href="<?php echo home_url('/history-timeline'); ?>">History &amp; Timeline</a>
-                    <a href="<?php echo home_url('/child-protection-safety'); ?>">Child Protection &amp; Safety</a>
                 </div>
             </div>
         </div>
@@ -301,33 +300,40 @@
             <div class="cbm-dropdown-menu cbm-mega-menu">
                 <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">Serve</p>
-                    <a href="<?php echo home_url('/volunteer-opportunities'); ?>">Volunteer Opportunities</a>
-                    <a href="<?php echo home_url('/serve-on-a-mission-trip'); ?>">Serve on a Mission Trip</a>
-                    <a href="<?php echo home_url('/summer-seasonal-staff'); ?>">Summer &amp; Seasonal Staff</a>
-                    <a href="<?php echo home_url('/work-at-a-cbm-camp'); ?>">Work at a CBM Camp</a>
+                    <a href="<?php echo home_url('/volunteer-opportunities'); ?>">Volunteer</a>
+                    <a href="<?php echo home_url('/serve-on-a-mission-trip'); ?>">Go on a Mission Trip</a>
+                    <a href="<?php echo home_url('/work-at-summer-camp'); ?>">Work at Summer Camp</a>
+                    <a href="<?php echo home_url('/full-time-christian-camp-ministry'); ?>">Full-Time Christian Camp Ministry</a>
+                    <a href="<?php echo home_url('/released-time-bible-education'); ?>">Teach Children the Bible</a>
+                    <a href="<?php echo home_url('/gospel-ministry-planting'); ?>">Plant a New Ministry</a>
                 </div>
                 <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">Training &amp; Calling</p>
                     <a href="<?php echo home_url('/internship-program'); ?>">Enrichment &amp; Immersion Internships</a>
+                    <a href="<?php echo home_url('/work-at-summer-camp'); ?>">Summer Internships</a>
                     <a href="<?php echo home_url('/the-missionary-call'); ?>">The Missionary Calling</a>
-                    <a href="<?php echo home_url('/missionary-pathway'); ?>">Missionary Pathway</a>
+                    <a href="<?php echo home_url('/missionary-pathway'); ?>">The Missionary Pathway</a>
                     <a href="<?php echo home_url('/leadership-development'); ?>">Leadership Development</a>
-                    <a href="<?php echo home_url('/missionary-ministry-training'); ?>">Missionary &amp; Ministry Training</a>
-                    <a href="<?php echo home_url('/ministry-training-center'); ?>">Missionary &amp; Intern Training Center</a>
-                    <a href="<?php echo home_url('/ministry-opportunities'); ?>">Ministry Opportunities</a>
-                    <a href="<?php echo home_url('/ministry-camp-staff-training'); ?>">Ministry &amp; Camp Staff Training</a>
-                    <a href="<?php echo home_url('/ministry-training-center'); ?>">Ministry Training Center</a>
+                    <a href="<?php echo home_url('/ministry-opportunities'); ?>">Current Openings - Join the Mission</a>
                 </div>
                 <div class="cbm-mega-col">
-                    <p class="cbm-mega-heading">Church Partnership</p>
-                    <a href="<?php echo home_url('/invite-a-missionary'); ?>">Invite a Missionary to Your Church</a>
+                    <p class="cbm-mega-heading">Church &amp; Organization partnerships</p>
+                    <a href="<?php echo home_url('/sending-church'); ?>">Send a Missionary to CBM</a>
+                    <a href="<?php echo home_url('/internship-program'); ?>">Send an Intern to CBM</a>
+                    <a href="<?php echo home_url('/released-time-bible-education'); ?>">Become a Host Site for Public School Ministry</a>
+                    <a href="<?php echo home_url('/christian-camps-retreats'); ?>">Find a Summer Camp</a>
+                    <a href="<?php echo home_url('/pastor-retreat');?>" class="la">Pastor &amp; Missionary Getaways</a>
+                    <a href="<?php echo home_url('/invite-a-missionary'); ?>">Invite a Missionary</a>
+                    <a href="<?php echo home_url('/tuckaleechee-retreat-center'); ?>">Retreat &amp; Conference Centers</a>
+                    <a href="<?php echo home_url('/mission-trips'); ?>">Mission Trips</a>
+                    <a href="<?php echo home_url('/volunteer-opportunities'); ?>">Bring a Volunteer Team</a>
+                    <a href="<?php echo home_url('/become-an-affiliate'); ?>">Affiliate With Us</a>
                     <a href="<?php echo home_url('/church-partnerships'); ?>">Church Partnerships</a>
                 </div>
                 <div class="cbm-mega-col">
-                    <p class="cbm-mega-heading">Prayer &amp; Engagement</p>
+                    <p class="cbm-mega-heading">Prayer &amp; Events</p>
                     <a href="<?php echo home_url('/prayer-center'); ?>">Prayer Center</a>
-                    <a href="<?php echo home_url('/host-attend-event'); ?>">Host or Attend an Event</a>
-                    <a href="<?php echo home_url('/prayer-calendar'); ?>">Prayer Calendar</a>
+                    <a href="<?php echo home_url('/upcoming-events'); ?>">Upcoming Events &amp; Retreats</a>
                 </div>
             </div>
         </div>

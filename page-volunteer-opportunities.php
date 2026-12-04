@@ -66,11 +66,11 @@
 <div class="s sl"><div class="si sin">
 <span class="lb">Getting Started</span><h2>How to Get Involved</h2>
 <p>The best way to begin is to connect with CBM directly and share your interest, availability, and location. Our team will help match you with volunteer opportunities near you or within a CBM ministry area that fits your gifts and schedule.</p>
-<p>Volunteering with CBM is also one of the most natural paths toward deeper involvement — including the <a href="<?php echo home_url('/internship-program');?>">CBM Internship Program</a>, <a href="<?php echo home_url('/summer-seasonal-staff');?>">seasonal staff</a>, or eventually <a href="<?php echo home_url('/missionary-pathway');?>">full-time missionary service</a>.</p>
+<p>Volunteering with CBM is also one of the most natural paths toward deeper involvement — including the <a href="<?php echo home_url('/internship-program');?>">CBM Internship Program</a>, <a href="<?php echo home_url('/work-at-summer-camp');?>">seasonal staff</a>, or eventually <a href="<?php echo home_url('/missionary-pathway');?>">full-time missionary service</a>.</p>
 <a href="<?php echo home_url('/the-missionary-call');?>" class="la">Sensing a Deeper Calling? Read About the Missionary Call</a>
 </div></div>
 
 <div class="cta"><h2>Start Serving Today</h2><p>There's a place for you in this ministry. Reach out and let's find the right opportunity together.</p>
-<div class="br"><a href="<?php echo home_url('/serve-on-a-mission-trip');?>" class="btn">Serve on a Mission Trip</a><a href="<?php echo home_url('/work-at-a-cbm-camp');?>" class="btng">Work at a CBM Camp</a></div></div>
+<div class="br"><a href="<?php echo home_url('/serve-on-a-mission-trip');?>" class="btn">Serve on a Mission Trip</a><a href="<?php echo home_url('/full-time-christian-camp-ministry');?>" class="btng">Work at a CBM Camp</a></div></div>
 <footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financial-stewardship');?>">Financial Stewardship</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>
 </div><?php wp_footer();?></body></html>

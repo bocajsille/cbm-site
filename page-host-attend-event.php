@@ -43,7 +43,7 @@
 <body <?php body_class(); ?>><?php wp_body_open(); ?><?php get_template_part('cbm-nav'); ?>
 <div id="w">
 <div class="h"><div class="hi">
-<p class="bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; Prayer &amp; Engagement &rsaquo; Upcoming Events</p>
+<p class="bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; Prayer &amp; Events &rsaquo; Upcoming Events</p>
 <h1>Upcoming Events</h1>
 </div></div>
 <div class="ib"><p>Across the CBM family, events are taking place throughout the year for children, teens, families, churches, volunteers, homeschoolers, pastors, missionaries, and ministry partners. This page serves as the central hub for upcoming events throughout Children's Bible Ministries.</p></div>

@@ -38,7 +38,7 @@
 <body <?php body_class(); ?>><?php wp_body_open(); ?><?php get_template_part('cbm-nav'); ?>
 <div id="w">
 <div class="h"><div class="hi">
-<p class="bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; Prayer &amp; Engagement &rsaquo; Become a Prayer Partner</p>
+<p class="bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; Prayer &amp; Events &rsaquo; Become a Prayer Partner</p>
 <h1>Become a Prayer Partner</h1>
 </div></div>
 <div class="ib"><p>Prayer has always been central to the ministry of Children's Bible Ministries. For nearly a century, faithful believers have prayed for the ministry of CBM. We invite you to join us as we continue asking the Lord to work in the lives of children, youth, families, churches, missionaries, and communities throughout the world.</p></div>
