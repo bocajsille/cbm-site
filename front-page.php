@@ -243,7 +243,7 @@ body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
                 <div class="cbm-program-icon">📚</div>
                 <h3>Released Time Bible Education</h3>
                 <p>Weekly or monthly Bible instruction during school hours, reaching children where they are with God's Word.</p>
-                <a href="<?php echo home_url('/public-school-ministry'); ?>" class="cbm-card-link">Learn More →</a>
+                <a href="<?php echo home_url('/released-time-bible-education'); ?>" class="cbm-card-link">Learn More →</a>
             </div>
             <div class="cbm-program-card">
                 <div class="cbm-program-icon">✉️</div>

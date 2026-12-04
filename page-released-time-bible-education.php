@@ -1,10 +1,10 @@
-<?php /* Template Name: Public School Ministry */ ?>
+<?php /* Template Name: Released Time Bible Education */ ?>
 <!DOCTYPE html>
 <html <?php language_attributes(); ?>>
 <head>
 <meta charset="<?php bloginfo('charset'); ?>">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Public School Ministry | Children's Bible Ministries</title>
+<title>Released Time Bible Education | Children's Bible Ministries</title>
 <meta name="description" content="Released Time Bible Education allows children to receive Bible instruction during the public school day — legally, voluntarily, and off school property.">
 <?php wp_head(); ?>
 <style>
@@ -58,8 +58,8 @@ body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background
 
 <div class="cbm-hero-band">
     <div class="cbm-hero-inner">
-        <p class="cbm-breadcrumb"><a href="<?php echo home_url(); ?>">Home</a> &rsaquo; Programs &amp; Outreach &rsaquo; Public School Ministry</p>
-        <h1>Public School Ministry</h1>
+        <p class="cbm-breadcrumb"><a href="<?php echo home_url(); ?>">Home</a> &rsaquo; Programs &amp; Outreach &rsaquo; Released Time Bible Education</p>
+        <h1>Released Time Bible Education</h1>
     </div>
 </div>
 

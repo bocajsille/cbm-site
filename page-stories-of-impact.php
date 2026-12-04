@@ -93,7 +93,7 @@ body{font-family:'Segoe UI',system-ui,sans-serif;background:#fff;color:#1a2940;}
 <div>
 <h3>A Child Encounters the Gospel</h3>
 <p>Released Time Bible Education creates opportunities to share God's Word with children who might not otherwise hear it. Add your full story content here.</p>
-<a href="<?php echo home_url('/public-school-ministry');?>" class="la">Learn About Released Time</a>
+<a href="<?php echo home_url('/released-time-bible-education');?>" class="la">Learn About Released Time</a>
 </div>
 </div>
 </div></div>

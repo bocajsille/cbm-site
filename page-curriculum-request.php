@@ -106,7 +106,7 @@
 <div class="cta"><h2>Questions About the Curriculum?</h2><p>Explore the full Character-Building Curriculum page to learn more about its content, authors, and how it's used across CBM ministries.</p>
 <div class="br">
 <a href="<?php echo home_url('/character-building-curriculum');?>" class="btn">Character-Building Curriculum</a>
-<a href="<?php echo home_url('/public-school-ministry');?>" class="btng">Explore Released Time</a>
+<a href="<?php echo home_url('/released-time-bible-education');?>" class="btng">Explore Released Time</a>
 </div></div>
 
 <footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financials-financial-accountability');?>">Financial Accountability</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>

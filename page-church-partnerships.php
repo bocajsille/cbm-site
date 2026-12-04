@@ -62,7 +62,7 @@
 <span class="lb">Ways to Partner</span>
 <h2>Ways Churches Partner With CBM</h2>
 <div class="ways-grid">
-<div class="way-card"><h3>Released Time Bible Education</h3><p>Host or support Bible Released Time programs — providing space, volunteers, and prayer support to bring Bible instruction to public school children during the school day.</p><a href="<?php echo home_url('/public-school-ministry');?>">Learn About Released Time</a></div>
+<div class="way-card"><h3>Released Time Bible Education</h3><p>Host or support Bible Released Time programs — providing space, volunteers, and prayer support to bring Bible instruction to public school children during the school day.</p><a href="<?php echo home_url('/released-time-bible-education');?>">Learn About Released Time</a></div>
 <div class="way-card"><h3>Camps &amp; Retreat Ministry</h3><p>Partner through participation in Christian camps, retreats, and group ministries. Camp properties serve as venues for discipleship, fellowship, and spiritual renewal for church groups of all ages.</p><a href="<?php echo home_url('/christian-camps-retreats');?>">Explore Camp Ministry</a></div>
 <div class="way-card"><h3>Retreat Center Partnerships</h3><p>Utilize the Retreat Center at CBM's Tennessee Headquarters for leadership retreats, staff planning, discipleship gatherings, and ministry renewal — often at discounted rates.</p><a href="<?php echo home_url('/tuckaleechee-retreat-center');?>">Learn About the Retreat Center</a></div>
 <div class="way-card"><h3>Invite a Missionary</h3><p>CBM missionaries regularly visit churches to share ministry updates, preach, teach at conferences, and encourage congregations. Opportunities include Sunday services, missions conferences, youth meetings, and children's programs.</p><a href="<?php echo home_url('/invite-a-missionary');?>">Request a Missionary Visit</a></div>
@@ -109,7 +109,7 @@
 
 <div class="cta"><h2>Partner in the Mission</h2><p>Churches and CBM are stronger together. Let's explore how we can serve children, families, and communities side by side.</p>
 <div class="br">
-<a href="<?php echo home_url('/public-school-ministry');?>" class="btn">Learn About Released Time</a>
+<a href="<?php echo home_url('/released-time-bible-education');?>" class="btn">Learn About Released Time</a>
 <a href="<?php echo home_url('/locations-of-ministry');?>" class="btng">Locations of Ministry</a>
 </div></div>
 <footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financials-financial-accountability');?>">Financial Accountability</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>

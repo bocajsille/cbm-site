@@ -268,11 +268,14 @@
                 <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">What We Do</p>
                     <a href="<?php echo home_url('/christian-camps-retreats'); ?>">Christian Camps &amp; Retreats</a>
-                    <a href="<?php echo home_url('/public-school-ministry'); ?>">Public School Ministry</a>
+                    <a href="<?php echo home_url('/released-time-bible-education'); ?>">Public School Ministry</a>
                     <a href="<?php echo home_url('/mission-trips'); ?>">Mission Trips</a>
-                    <a href="<?php echo home_url('/character-building-curriculum'); ?>">Character-Building Curriculum</a>
-                    <a href="<?php echo home_url('/homeschool-events'); ?>">Homeschool Events</a>
-                    <a href="<?php echo home_url('/tuckaleechee-retreat-center'); ?>">Retreat Center</a>
+                    <a href="<?php echo home_url('/internship-program'); ?>">Enrichment &amp; Immersion Programs</a>
+                    <a href="<?php echo home_url('/leadership-development'); ?>">Leadership Training</a>
+                    <!-- <a href="<?php echo home_url('/character-building-curriculum'); ?>">Character-Building Curriculum</a> -->
+                    <a href="<?php echo home_url('/homeschool-events'); ?>">Serving Homeschoolers</a>
+                    <a href="<?php echo home_url('/tuckaleechee-retreat-center'); ?>">Our Conference & Retreat Centers</a>
+                    <a href="<?php echo home_url('/gospel-ministry-planting'); ?>">Gospel Ministry Planting</a>
                 </div>
                 <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">Impact &amp; Stewardship</p>
