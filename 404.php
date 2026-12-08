@@ -77,7 +77,7 @@ body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background
 
     <div class="cbm-404-body">
         <div class="cbm-404-number">404</div>
-        <h1>Page Not Found</h1>
+        <h1>Page Not Found, blame Jacob</h1>
         <p>Sorry, we couldn't find that page. It may have moved or the link might be incorrect.</p>
         <a href="<?php echo home_url(); ?>" class="cbm-404-btn">Return Home</a>
     </div>
