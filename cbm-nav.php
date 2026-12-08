@@ -378,18 +378,20 @@
             </button>
             <div class="cbm-dropdown-menu cbm-mega-menu">
                 <div class="cbm-mega-col">
-                    <p class="cbm-mega-heading">Give</p>
+                    <!-- <p class="cbm-mega-heading">Give</p> -->
                     <a href="<?php echo home_url('/ways-to-give'); ?>">Ways to Give</a>
-                    <a href="<?php echo home_url('/missionary-and-mission-trip-support'); ?>">Support Missionaries &amp; Mission Trips</a>
+                    <a href="<?php echo home_url('/missionary-and-mission-trip-support'); ?>">Support a Missionary or Mission Trip</a>
                     <a href="<?php echo home_url('/donor-care'); ?>">Donor Care</a>
+                    <a href="<?php echo home_url('/fundraising-events'); ?>">Fundraising Events</a>
+                    <a href="<?php echo home_url('/fundraising-events'); ?>">For Grantmakers & Foundations</a>
                 </div>
                 <div class="cbm-mega-col">
-                    <p class="cbm-mega-heading">Strategic Funds</p>
-                    <a href="<?php echo home_url('/strategic-funds'); ?>">Strategic Funds Overview</a>
+                    <p class="cbm-mega-heading">Strategic Giving Opportunities</p>
+                    <!-- <a href="<?php echo home_url('/strategic-funds'); ?>">Strategic Funds Overview</a> -->
                     <a href="<?php echo home_url('/global-impact-fund'); ?>">Global Impact Fund</a>
                     <a href="<?php echo home_url('/expansion-fund'); ?>">Expansion Fund</a>
                     <a href="<?php echo home_url('/pastor-missionary-rest-renewal-fund'); ?>">Pastor &amp; Missionary Rest &amp; Renewal Fund</a>
-                    <a href="<?php echo home_url('/capital-campaign'); ?>">Capital Campaign</a>
+                    <a href="<?php echo home_url('/capital-campaign'); ?>">Capital Campaign: Own the Training Center Property</a>
                 </div>
             </div>
         </div>
