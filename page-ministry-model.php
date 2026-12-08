@@ -403,7 +403,7 @@ body { font-family: 'Georgia', serif; color: #1a1a1a; }
         <p>Beyond individual learning, correspondence lessons often foster <strong>family-wide engagement with Scripture</strong>. Parents, guardians, and siblings frequently participate alongside the enrolled child, creating opportunities for shared Bible learning, gospel conversations, and discipleship within the home.</p>
         <p>Completion of one year of Bible Correspondence Lessons typically includes <strong>approximately 8–10 consecutively mailed lessons</strong>. All CBM correspondence lessons are provided <strong>completely free of charge</strong>, removing financial barriers and ensuring that access to God's Word remains open to every child and family.</p>
         <div class="cbm-c-buttons">
-          <a href="/bible-lessons-for-children" class="cbm-btn-outline">View Bible Lessons by Mail or Email</a>
+          <a href="/bible-lessons" class="cbm-btn-outline">View Bible Lessons by Mail or Email</a>
           <a href="/christian-camps-and-camp-ministry" class="cbm-btn-outline">Explore CBM Camps &amp; Camp Ministry</a>
         </div>
       </div>
@@ -429,7 +429,7 @@ body { font-family: 'Georgia', serif; color: #1a1a1a; }
         <div class="cbm-c-buttons">
           <a href="/christian-camps-and-camp-ministry" class="cbm-btn-outline">Explore CBM Camps &amp; Camp Ministry</a>
           <a href="/tuckaleechee-retreat-center" class="cbm-btn-outline">Learn About the Retreat Center</a>
-          <a href="/bible-lessons-for-children" class="cbm-btn-outline">View Bible Lessons by Mail or Email</a>
+          <a href="/bible-lessons" class="cbm-btn-outline">View Bible Lessons by Mail or Email</a>
           <a href="/church-partnerships" class="cbm-btn-outline">Explore Church Partnerships</a>
         </div>
       </div>

@@ -249,7 +249,7 @@ body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; }
                 <div class="cbm-program-icon">✉️</div>
                 <h3>Correspondence Lessons</h3>
                 <p>Bible studies that earn camp discounts while building spiritual foundations at home — free of charge.</p>
-                <a href="<?php echo home_url('/bible-lessons-for-children'); ?>" class="cbm-card-link">Get Lessons →</a>
+                <a href="<?php echo home_url('/bible-lessons'); ?>" class="cbm-card-link">Get Lessons →</a>
             </div>
         </div>
     </section>

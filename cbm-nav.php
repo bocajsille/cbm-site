@@ -346,19 +346,27 @@
             <div class="cbm-dropdown-menu cbm-mega-menu">
                 <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">Family Resources</p>
-                    <a href="<?php echo home_url('/bible-lessons-for-children'); ?>">Bible Lessons for Children</a>
-                    <a href="<?php echo home_url('/cbm-kids'); ?>">CBM Kids</a>
+                    <a href="<?php echo home_url('/bible-lessons'); ?>">Bible Lessons &amp; Discipleship</a>
+                    <a href="<?php echo home_url('/bible-memory-program'); ?>">Bible Memory Program</a>
+                    <a href="<?php echo home_url('/character-building-curriculum'); ?>">Character-Building Curriculum</a>
+                    <a href="<?php echo home_url('/tuckaleechee-retreat-center'); ?>">Christian Retreat Centers &amp; Cabins</a>
+                    <!-- <a href="<?php echo home_url('/cbm-kids'); ?>">KidZone Site</a> -->
+                    <a href="https://cbmkidzone1935.wixsite.com/cbmkidzone" target="_blank">KidZone Site</a>
+                    <a href="<?php echo home_url('/internship-program'); ?>">Enrichment &amp; Immersion Programs</a>
+                    <a href="<?php echo home_url('/christian-camps-retreats'); ?>">Christian Camps</a>
                 </div>
-                <div class="cbm-mega-col">
+                <!-- <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">Church &amp; Leader Resources</p>
                     <a href="<?php echo home_url('/released-time-starter-kit'); ?>">Released Time Starter Kit</a>
-                    <a href="<?php echo home_url('/character-building-curriculum'); ?>">Character-Building Curriculum</a>
                     <a href="<?php echo home_url('/camp-resources'); ?>">Camp Resources</a>
                     <a href="<?php echo home_url('/retreat-resources'); ?>">Retreat Resources</a>
-                </div>
+                </div> -->
                 <div class="cbm-mega-col">
-                    <p class="cbm-mega-heading">Historical Ministry Narratives</p>
-                    <a href="<?php echo home_url('/stories-of-gods-faithfulness'); ?>">Stories of God's Faithfulness</a>
+                    <p class="cbm-mega-heading">Publications</p>
+                    <a href="<?php echo home_url('/the-channel'); ?>">The Channel Magazine</a>
+                    <a href="<?php echo home_url('/hedged-in'); ?>">Founder's Book - Hedged In</a>
+                    <a href="<?php echo home_url('/75th-anniversary'); ?>">75th Anniversary Book</a>
+                    <a href="<?php echo home_url('/blessings-of-music'); ?>">CBM Song Book - Blessings of Music</a>
                 </div>
             </div>
         </div>

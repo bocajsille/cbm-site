@@ -110,7 +110,7 @@ body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background
         <h2>Camps and Bible Correspondence Lessons</h2>
         <p>Camp ministry is intentionally connected to CBM's Bible Correspondence Lessons program. At locations that operate camp properties, children who complete Bible correspondence lessons receive significant discounts toward camp attendance, reinforcing the value of consistent engagement with Scripture.</p>
         <p>In some locations, a child's first week of camp following completion of Bible lessons is offered at no cost, with continued lesson completion resulting in ongoing discounted opportunities. This integration encourages children to move from personal Bible study into immersive, community-based discipleship experiences.</p>
-        <a href="<?php echo home_url('/bible-lessons-for-children'); ?>" class="cbm-link-arrow">View Bible Lessons by Mail or Email</a>
+        <a href="<?php echo home_url('/bible-lessons'); ?>" class="cbm-link-arrow">View Bible Lessons by Mail or Email</a>
     </div>
 </section>
 

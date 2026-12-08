@@ -1,10 +1,10 @@
-<?php /* Template Name: Bible Lessons for Children */ ?>
+<?php /* Template Name: Bible Lessons &amp; Discipleship */ ?>
 <!DOCTYPE html>
 <html <?php language_attributes(); ?>>
 <head>
 <meta charset="<?php bloginfo('charset'); ?>">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bible Lessons for Children | Children's Bible Ministries</title>
+<title>Bible Lessons &amp; Discipleship | Children's Bible Ministries</title>
 <?php wp_head(); ?>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}body{font-family:'Segoe UI',system-ui,sans-serif;background:#fff;color:#1a2940;}
@@ -27,8 +27,8 @@
 <body <?php body_class(); ?>><?php wp_body_open(); ?><?php get_template_part('cbm-nav'); ?>
 <div id="w">
 <div class="h"><div class="hi">
-<p class="bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; Family &amp; Children Resources &rsaquo; Bible Lessons for Children</p>
-<h1>Bible Lessons for Children</h1>
+<p class="bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; Family &amp; Children Resources &rsaquo; Bible Lessons &amp; Discipleship</p>
+<h1>Bible Lessons &amp; Discipleship</h1>
 </div></div>
 <div class="coming"><div class="coming-inner">
 <h2>This Page Is Coming Soon</h2>
