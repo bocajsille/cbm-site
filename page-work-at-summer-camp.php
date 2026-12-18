@@ -1,4 +1,4 @@
-<?php /* Template Name: Summer and Seasonal Staff */ ?>
+<?php /* Template Name: Work at a Summer Camp */ ?>
 <!DOCTYPE html>
 <html <?php language_attributes(); ?>>
 <head>
