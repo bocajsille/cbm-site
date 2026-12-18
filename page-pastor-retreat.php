@@ -133,7 +133,7 @@
 <div class="cta"><h2>Are You a Pastor, Missionary, or Ministry Leader?</h2><p>You give so much of yourself in service to others. Let us give you a place to rest.</p>
 <div class="br">
 <a href="https://www.tuckaleecheeretreatcenter.com" target="_blank" rel="noopener" class="btn">Visit TRC Website</a>
-<a href="<?php echo home_url('/pastor-missionary-rest-renewal-fund');?>" class="btng">Pastor &amp; Missionary Rest &amp; Renewal Fund</a>
+<a href="<?php echo home_url('/pastor-missionary-rest-renewal-fund');?>" class="btng">Pastor and Missionary Rest &amp; Renewal Fund</a>
 </div></div>
 
 <footer class="ft"><div class="ft-i"><p>&copy; <?php echo date('Y');?> Children's Bible Ministries, Inc. &bull; <a href="<?php echo home_url('/financial-stewardship');?>">Financial Stewardship</a> &bull; <a href="<?php echo home_url('/child-protection-safety');?>">Child Protection Policy</a></p></div></footer>

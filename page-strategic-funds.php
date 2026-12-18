@@ -76,7 +76,7 @@
 
 <div class="fund-section">
 <span class="lb">People</span>
-<h2>Pastor &amp; Missionary Rest &amp; Renewal Fund</h2>
+<h2>Pastor and Missionary Rest &amp; Renewal Fund</h2>
 <p>Pastors and missionaries often spend years investing in others while rarely receiving opportunities for intentional rest, encouragement, and renewal. This fund helps provide retreats, respite opportunities, lodging assistance, and ministry care experiences designed to strengthen those serving in Gospel ministry.</p>
 <div class="ideal">Ideal for:</div>
 <ul><li>Pastoral care</li><li>Missionary encouragement</li><li>Retreat scholarships</li><li>Ministry leader renewal</li></ul>

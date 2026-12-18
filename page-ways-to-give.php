@@ -60,7 +60,7 @@
 <span class="lb">Give Online</span>
 <h2>Give Online</h2>
 <div class="give-embed">
-<p>⚠️ <strong>Webmaster note:</strong> Embed the giving form here (continuetogive.com/cbm or your preferred giving platform). The form should include a fund/designation dropdown with options for: Where Most Needed, Global Impact Fund, Expansion Fund, Capital Campaign, Special Projects, Missionary Support, Mission Trip Support, Pastor &amp; Missionary Rest &amp; Renewal Fund, Other.</p>
+<p>⚠️ <strong>Webmaster note:</strong> Embed the giving form here (continuetogive.com/cbm or your preferred giving platform). The form should include a fund/designation dropdown with options for: Where Most Needed, Global Impact Fund, Expansion Fund, Capital Campaign, Special Projects, Missionary Support, Mission Trip Support, Pastor and Missionary Rest &amp; Renewal Fund, Other.</p>
 <a href="https://www.continuetogive.com/cbm" target="_blank" rel="noopener">Give Now at ContinueToGive.com</a>
 </div>
 </div></div>

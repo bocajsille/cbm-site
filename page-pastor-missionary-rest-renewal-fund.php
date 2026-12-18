@@ -42,7 +42,7 @@
 <div id="w">
 
 <div class="h"><div class="hi">
-<p class="bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; <a href="<?php echo home_url('/strategic-funds');?>">Strategic Funds</a> &rsaquo; Pastor &amp; Missionary Rest &amp; Renewal Fund</p>
+<p class="bc"><a href="<?php echo home_url();?>">Home</a> &rsaquo; <a href="<?php echo home_url('/strategic-funds');?>">Strategic Funds</a> &rsaquo; Pastor and Missionary Rest &amp; Renewal Fund</p>
 <h1>Pastor and Missionary Rest &amp; Renewal Fund</h1>
 </div></div>
 

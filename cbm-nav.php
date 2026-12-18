@@ -318,6 +318,7 @@
                 </div>
                 <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">Church &amp; Organization partnerships</p>
+                    <a href="<?php echo home_url('/church-partnerships'); ?>">Church Partnerships</a>
                     <a href="<?php echo home_url('/sending-church'); ?>">Send a Missionary to CBM</a>
                     <a href="<?php echo home_url('/internship-program'); ?>">Send an Intern to CBM</a>
                     <a href="<?php echo home_url('/released-time-bible-education'); ?>">Become a Host Site for Public School Ministry</a>
@@ -328,7 +329,6 @@
                     <a href="<?php echo home_url('/mission-trips'); ?>">Mission Trips</a>
                     <a href="<?php echo home_url('/volunteer-opportunities'); ?>">Bring a Volunteer Team</a>
                     <a href="<?php echo home_url('/become-an-affiliate'); ?>">Affiliate With Us</a>
-                    <a href="<?php echo home_url('/church-partnerships'); ?>">Church Partnerships</a>
                 </div>
                 <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">Prayer &amp; Events</p>
@@ -383,14 +383,14 @@
                     <a href="<?php echo home_url('/missionary-and-mission-trip-support'); ?>">Support a Missionary or Mission Trip</a>
                     <a href="<?php echo home_url('/donor-care'); ?>">Donor Care</a>
                     <a href="<?php echo home_url('/fundraising-events'); ?>">Fundraising Events</a>
-                    <a href="<?php echo home_url('/fundraising-events'); ?>">For Grantmakers & Foundations</a>
+                    <a href="<?php echo home_url('/grantmakers-and-foundations'); ?>">For Grantmakers & Foundations</a>
                 </div>
                 <div class="cbm-mega-col">
                     <p class="cbm-mega-heading">Strategic Giving Opportunities</p>
                     <!-- <a href="<?php echo home_url('/strategic-funds'); ?>">Strategic Funds Overview</a> -->
                     <a href="<?php echo home_url('/global-impact-fund'); ?>">Global Impact Fund</a>
                     <a href="<?php echo home_url('/expansion-fund'); ?>">Expansion Fund</a>
-                    <a href="<?php echo home_url('/pastor-missionary-rest-renewal-fund'); ?>">Pastor &amp; Missionary Rest &amp; Renewal Fund</a>
+                    <a href="<?php echo home_url('/pastor-missionary-rest-renewal-fund'); ?>">Pastor and Missionary Rest &amp; Renewal Fund</a>
                     <a href="<?php echo home_url('/capital-campaign'); ?>">Capital Campaign: Own the Training Center Property</a>
                 </div>
             </div>
